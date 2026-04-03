@@ -1,0 +1,94 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0d0c0d;
+  background: linear-gradient(90deg, rgba(13, 12, 13, 0.33) 0%, rgba(8, 7, 7, 1) 0%, rgba(8, 5, 7, 1) 80%, rgb(114, 10, 149) 99%);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  /* box-shadow: 0 2px 10px rgba(118, 112, 112, 0.1); */
+  /* box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(47, 3, 34, 0.036) 0px 32px 16px; */
+  box-shadow: rgba(240, 242, 245, 0.4) 0px 0px 0px 2px, rgba(234, 236, 239, 0.65) 0px 4px 6px -1px, rgba(245, 240, 240, 0.08) 0px 1px 0px inset;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #24680c !important;
+}
+
+/* ===== HOME SECTION ===== */
+.container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.gold{
+    color: #e0b0ff;
+}
+
+.container p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ===== BUTTON STYLES ===== */
+.btn-custom {
+  background-color: #0d6efd;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #212529;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 60px;
+  font-size: 0.9rem;
+}
+
+/* ===== PROJECT CARDS ===== */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== CONTACT FORM ===== */
+form input, form textarea {
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  border: 1px solid #ccc !important;
+}
+
+form button {
+  border-radius: 30px;
+  padding: 10px 25px;
+}

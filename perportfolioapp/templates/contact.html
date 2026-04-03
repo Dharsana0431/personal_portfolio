@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+
+
+  <div class="container mt-3 p-3 text-center">
+    <h4 class="container mt-3 p-3 text-center fs-3" style="color: #b1a6af;"><i>Looking for a passionate Python/Django developer? Let’s talk! <i class="fa-regular fa-face-smile"></i>....</i></h4>
+  </div>
+
+ 
+
+  <!-- contactform -->
+   <div class="container mt-5">
+    <h2 class="text-center mb-4" style="color: rgb(150, 163, 125);">Get In Touch</h2>
+    <form method="POST" class="col-md-6 mx-auto">
+      {% csrf_token %}
+      {% for field in form %}
+       <div class="mb-3 text-start">
+         {{ field.label_tag }}
+         {{ field }}
+       </div>
+      {% endfor %}
+
+      <br>
+
+      <button type="submit" class="btn btn-primary w-100">
+        Send Message
+      </button>
+    </form>
+
+   </div>
+   <br>
+   <hr>
+   <br>
+    <div class="d-flex justify-content-center align-items-center mt-2 gap-4" >
+    <button type="button" class="btn btn-secondary " style="background-color: black;" data-bs-toggle="tooltip" data-bs-placement="bottom" title="dharsanacs55@gmail.com">
+     <i class="fa-regular fa-envelope" style="color: #24680c;"></i>
+   </button>
+   <button type="button" class="btn btn-secondary " style="background-color: black;" data-bs-toggle="tooltip" data-bs-placement="bottom" title="+91 7448964432">
+     <i class="fa-solid fa-phone" style="color: #24680c;"></i>
+   </button>
+    <a href="https://www.linkedin.com/in/dharsana-c-s-a697b92a9"><button type="button" class="btn btn-secondary " style="background-color: black;" data-bs-toggle="tooltip" data-bs-placement="bottom" title="https://www.linkedin.com/in/dharsana-c-s-a697b92a9">
+     <i class="fa-brands fa-linkedin" style="color: #24680c;"></i>
+   </button></a>
+    <a href="https://github.com/Dharsana0431"><button type="button" class="btn btn-secondary" style="background-color: black;" data-bs-toggle="tooltip" data-bs-placement="bottom" title="https://github.com/Dharsana0431">
+     <i class="fa-brands fa-github" style="color: #24680c;"></i>
+   </button></a>
+  </div>
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+

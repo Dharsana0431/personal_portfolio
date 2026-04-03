@@ -1,0 +1,18 @@
+/* Force form inputs visible on black bg */
+input, textarea {
+    background-color: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid #4caf50 !important;
+}
+
+input:focus, textarea:focus {
+    background-color: transparent;
+    color: #ffffff;
+    border-color: #9acd32;
+    outline: none;
+    box-shadow: none;
+}
+
+label {
+    color: #9acd32;
+}

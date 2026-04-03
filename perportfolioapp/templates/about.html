@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+
+  <div class="row mt-3 pt-3 px-3" >
+    <div class="col-9 text-center mt-3 pt-5 " data-aos="flip-left" data-aos-delay="100" data-aos-anchor=".example-selector">
+      <i><p class="summaryp  px-5 mx-5 fs-3 text-center fst-italic" style="color: #f7f5dd" >  <i class="fa-solid fa-quote-left"></i> Hi, Dharsana here!!! A dynamic web developer with expertise in HTML, CSS, Bootstrap, JavaScript, Python with Django. 
+      Eager to learn and contribute to crafting visually engaging web interfaces. Enthusiastic and dedicated volunteer with a strong motivation to learn new skills and adapt to  diverse environments.<i class="fa-solid fa-quote-right"></i></p></i>
+    </div>
+    <div class="col-3 text-center  mt-2 pt-3" data-aos="flip-left" data-aos-delay="100" data-aos-anchor=".example-selector">
+      <img src="{% static 'img/About Me.jpeg' %}" alt="aboutme" width="70%" height="70%" class="about-img" style=" mix-blend-mode: screen;">
+    </div>
+  </div>
+
+  <div class="row mt-3 pt-3 px-3" >
+    <div class="col-3 text-center  mt-2 pt-3" data-aos="flip-left" data-aos-delay="100" data-aos-anchor=".example-selector">
+      <img src="{% static 'img/education.jpeg' %}" alt="aboutme" width="70%" height="70%" class="about-img" style=" mix-blend-mode: screen;">
+    </div>
+    <div class="col-9 text-center mt-3 pt-5" data-aos="flip-left" data-aos-delay="100" data-aos-anchor=".example-selector">
+      <i><p class="summaryp  px-5 mx-5 fs-3 text-center fst-italic" style="color: #f7f5dd" >  <i class="fa-solid fa-quote-left"></i> With a strong academic background, completing both my B.Sc and M.Sc in Computer Science from Malankara Catholic College - I've built a deep passion for turning ideas into functional, user-focused applications and continuously growing as a developer.<i class="fa-solid fa-quote-right"></i></p></i>
+    </div>
+  </div>
+
+    <div class="row mt-3 pt-3 px-3" >
+    <div class="col-9 text-center mt-3 pt-5" data-aos="flip-left" data-aos-delay="100" data-aos-anchor=".example-selector">
+      <i><div class="summaryp  px-5 mx-5 fs-3 text-center fst-italic" style="color: #c4c699" >
+        <h3 class="link-underline-secondary" style="color: #f7f5dd;">TECHNICAL SKILLS</h3>
+        <ul class="no-bullets" >
+          <li>Html</li>
+          <li>CSS</li>
+          <li>Bootstrap</li>
+          <li>Python</li>
+          <li>Django</li>
+        </ul>
+        <br>
+        <h3 class="underline-secondary" style="color: #f7f5dd;">SOFT SKILLS</h3>
+        <ul class="no-bullets">
+          <li>Communication</li>
+          <li>Teamwork</li>
+          <li>Problem-solving</li>
+          <li>Time management</li>
+          <li>Adaptability</li>
+          <li>Detail-oriented</li>
+        </ul>
+      </div></i>
+    </div>
+    <div class="col-3 text-center  mt-1 pt-1" data-aos="flip-left" data-aos-delay="100" data-aos-anchor=".example-selector">
+      <img src="{% static 'img/techs.jpeg' %}" alt="aboutme" width="70%" height="70%" class="about-img" style=" mix-blend-mode: screen;">
+    </div>
+  </div>
+
+  
+{% endblock %}
+  
+
+
+
+
+
+
+
+
+
+
+
+  <script src="../../assets/vendor/aos/dist/aos.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      offset: 200,
+      duration: 600,
+      easing: 'ease-in-sine',
+      delay: 100,
+    });
+  </script>
+
